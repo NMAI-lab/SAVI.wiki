@@ -1,1 +1,1 @@
-We implemented a thing.
+The agent behaviour is implemented using the AgentSpeak Language (ASL) and interpreted by Jason. The implementation in ASL is located in the savi/asl directory. It is possible to have asl files include additional asl files in their implementation using the {include("fileName.asl")} syntax.
