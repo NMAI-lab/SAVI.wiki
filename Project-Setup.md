@@ -1,3 +1,5 @@
 This project uses both [Jason](http://jason.sourceforge.net/wp/) and [Processing](https://processing.org/). Jar files associated with both of these dependencies need to be added to the project configuration in order to run the project from source.
 
 Note: Jason must be configured before it will properly run. Using the Jason configuration tool (located in the libs/jason-x.x.jar) Java Home property must be set to the location of the Java JDK installed on that computer. It is recommended that version 1.8 of the JDK be used. Setting this using system variables (such as environment variables on Windows) will not work.
+
+The project's root directory contains two directories: jasonDebuging and saviSimulation. The jasonDebuging directory contains a testing stub that can be run using the jason plugin for jedit. This is useful for debugging agent behaviours using the jason mind inspector. The main savi project is in the saviSimulation directory.
