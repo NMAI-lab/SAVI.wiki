@@ -1,6 +1,6 @@
 The SAVI simulation uses a configuration file, called config.cfg, to define some of the properties of the environment. An example of config.cfg is provided below. An explanation of these properties is provided at the end of the file.
 
-NUMBER_TREES = 0
+```NUMBER_TREES = 0
 NUMBER_HOUSES = 0
 NUMBER_THREATS = 15
 X_PIXELS = 991
@@ -15,6 +15,8 @@ REASONING_CYCLE_PERIOD = 5
 TREE_SIZE = 15
 HOUSE_SIZE = 15
 THREAT_SIZE = 10
+
+
 
 Property definitions:
 * NUMBER_TREES: Number of trees on the map
