@@ -1,6 +1,6 @@
 The SAVI simulation uses a configuration file, called config.cfg, to define some of the properties of the environment. An example of config.cfg is provided below. An explanation of these properties is provided at the end of the file.
 
-```NUMBER_TREES = 0
+NUMBER_TREES = 0
 NUMBER_HOUSES = 0
 NUMBER_THREATS = 15
 X_PIXELS = 991
@@ -14,7 +14,7 @@ RANDOM_SEED = 776
 REASONING_CYCLE_PERIOD = 5
 TREE_SIZE = 15
 HOUSE_SIZE = 15
-THREAT_SIZE = 10```
+THREAT_SIZE = 10
 
 Property definitions:
 * NUMBER_TREES: Number of trees on the map
@@ -25,9 +25,9 @@ Property definitions:
 * FRAME_RATE: Frame rate of the simulation
 * MAX_SPEED: Maximum speed of moving objects
 * PERCEPTION_DISTANCE: Maximum distance that agents can perceive using their camera
-* WIFI_PERCEPTION_DISTANCE: Maximum distance that radio communication can propogate
+* WIFI_PERCEPTION_DISTANCE: Maximum distance that wifi communication can propogate
 * NUMBER_UAS: Number of UAS agents in the simulation
-* RANDOM_SEED: The random seed used for randomly generating the map
+* RANDOM_SEED: The random seed used for randomly generating the map. If the value is -1, the generation is random. Otherwise, the seed is used to generate all random values. 
 * REASONING_CYCLE_PERIOD: The length of simulation time required for a reasoning cycle (not being used at the moment)
 * TREE_SIZE: Radius of a tree (modelled as a sphere)
 * HOUSE_SIZE: Radius of a house (modelled as a sphere)
