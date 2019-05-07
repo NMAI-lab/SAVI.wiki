@@ -6,4 +6,6 @@ The project's root directory contains two directories: jasonDebuging and saviSim
 
 The saviSimulation directory contains the savi directory, where the source code is located, the SimImages directory, where the images used in the simulation GUI are found. There is also a configuration file called config.cfg which contains parameters used for the simulation environment, logging.properties, and testLogging.properties, which contains a number of configuration parameters for the jason logging utility.
 
+There are two programs that need to be executed in order to run SAVI: The simulation and the control station. The main methods for each of these are located in savi.jason_processing.SAVIWorld_model and savi.commandStation.CommandStationCore respectively.
+
 At runtime, savi generates a number of log files. These include mas.log, which is the general log file for the simulation, as well as a PerceptionLog_x.log and an AgentTimeStamps_x.log file for each agent in the simulation. The perception log is a file that is of the same format used as an input by the jasonDebuging testing stub (discussed on the [[Agent Debugger]] page) and is very useful for debugging behavioural anomalies. The AgentTimeStamps files contain time stamps for each agent reasoning cycle. This is useful for performance testing and bench marking.
