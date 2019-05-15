@@ -1,4 +1,4 @@
-This project uses both [Jason](http://jason.sourceforge.net/wp/) and [Processing](https://processing.org/). Jar files associated with both of these dependencies need to be added to the project configuration in order to run the project from source. Please note, this project was designed to work with Processing version 3.4.
+This project uses both [Jason](http://jason.sourceforge.net/wp/) and [Processing](https://processing.org/). Jar files associated with both of these dependencies need to be added to the project configuration in order to run the project from source. Please note, this project was designed to work with Processing version 3.4. This project also supports integration with Mason. The Jar file for Mason is available [here](https://cs.gmu.edu/~eclab/projects/mason/mason.19.jar).
 
 Note: Jason must be configured before it will properly run. Using the Jason configuration tool (located in the libs/jason-x.x.jar) Java Home property must be set to the location of the Java JDK installed on that computer. It is recommended that version 1.8 of the JDK be used. Setting this using system variables (such as environment variables on Windows) will not work.
 
