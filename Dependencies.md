@@ -15,4 +15,4 @@ Next, build your project in your IDE of choice (such as Eclipse or IntelliJ). Ad
 * jason-2.3.jar located in jason-2.3/libs
 * mason.19.jar
 
-Finally, set your project run configuration.
+Finally, set your project run configuration. The main program, which runs the simulator and a control station is located in savi.jason_processing.SAVI_Controller. The SAVI_Controller main method will set up the simulation as well as start the command station process (see line 72 of SAVI_Controller.java). To run only the command station, the main is located in savi.commandStation.CommandStationCore.
