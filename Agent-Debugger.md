@@ -1,6 +1,6 @@
-To support debugging of the agent behaviour, a debugging tool is included in the repository. This is included in the jasonDebugging folder of the repository.
+To support debugging of the agent behaviour, a debugging tool can be found [here](https://github.com/NMAI-lab/SAVI/files/3195521/Agent.Debug.JEDIT.Project.zip). 
 
-This directory contains several files:
+This includes a jasonDebugging folder that contains the following files:
 * DebugEnvironment.java
 * debugging.mas2j
 * various .asl files that contain behaviours written in AgnetSpeak
