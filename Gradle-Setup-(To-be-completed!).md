@@ -47,7 +47,19 @@ Clone the repository by running the following command:
 
 <details><summary><b>Step 3b: Import Gradle Project (Eclipse Users Only)</b></summary>
 <p>
-To be completed.
+<blockquote>
+
+1. Open Eclipse
+
+2. File -> Import... -> Gradle -> Existing Gradle Project -> Click <b>Next</b>.
+
+3. Click <b>Next</b> if you get the Welcome Screen
+
+4. Under <b>Project root directory</b>, enter the path for the cloned repository. Click <b>Finish</b>.
+
+5. The project has been imported successfully.
+
+</blockquote>
 </p>
 </details>
 
@@ -65,6 +77,25 @@ There are two ways of running the simulation:
 
 <details><summary><b>Optional: Creating a Runnable Jar File</b></summary>
 <p>
-To be completed.
+<blockquote>
+
+Creating a cross-platform JAR for the simulation can be done in one simple command: ```gradle buildJar```.
+
+The JAR file will be located under build/libs.
+
+</blockquote>
+</p>
+</details>
+
+<details><summary><b>Additional Gradle Resources for Getting Started</b></summary>
+<p>
+<blockquote>
+
+Gradle utilizes the same project structure as Maven, so you can use this resource to understand how the project is laid out: [Directory Structure](https://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html)
+
+An additional resource for understanding Gradle directories and files can be found [here](https://docs.gradle.org/current/userguide/organizing_gradle_projects.html).
+
+
+</blockquote>
 </p>
 </details>
