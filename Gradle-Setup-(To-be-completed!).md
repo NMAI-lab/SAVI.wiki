@@ -23,7 +23,7 @@ Clone the repository by running the following command:
 </p>
 </details>
 
-<details><summary><b>Step 3: Import Gradle Project (IntelliJ Users Only)</b></summary>
+<details><summary><b>Step 3a: Import Gradle Project (IntelliJ Users Only)</b></summary>
 <p>
 <blockquote>
 
@@ -45,7 +45,7 @@ Clone the repository by running the following command:
 </p>
 </details>
 
-<details><summary><b>Step 3: Import Gradle Project (Eclipse Users Only)</b></summary>
+<details><summary><b>Step 3b: Import Gradle Project (Eclipse Users Only)</b></summary>
 <p>
 To be completed.
 </p>
