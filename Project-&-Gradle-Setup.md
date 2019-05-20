@@ -35,7 +35,7 @@ Clone the repository by running the following command:
 
 4. File -> New -> Project From Existing Sources
 
-5. Navigate to where the repository was cloned, select the <b>build.gradle</b> file, and click <b>Ok</b>.
+5. Navigate the dialog box to where the repository was cloned, select the <b>build.gradle</b> file, and click <b>Ok</b>.
 
 6. Ensure that "Use auto-import" is checked. Select the "Use local Gradle distribution" radio button, and ensure that <b>Gradle home</b> points to the directory where Gradle was installed. Leave all other options as-is and select <b>Ok</b>.
 
