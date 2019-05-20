@@ -5,9 +5,9 @@
 
 Follow the instructions from the Gradle site <a href=https://gradle.org/install/>here</a>. 
 
-Ensure that the gradle executable has been set-up in your path correctly by running the following in a command prompt or terminal:
+Ensure that the gradle executable has been set-up in your path correctly by running the following in a command prompt or terminal: ```gradle -v```
 
-```gradle -v```
+<b>Please restart any open IDEs so that they pick up the changes to the PATH variable.</b>
 </blockquote>
 </p>
 </details>
