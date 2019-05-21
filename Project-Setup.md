@@ -23,7 +23,17 @@ Clone the repository by running the following command:
 </p>
 </details>
 
-<details><summary><b>Step 3a: Import Gradle Project (IntelliJ Users Only)</b></summary>
+<details><summary><b>Step 3a: Command Line Project (No IDE)</b></summary>
+<p>
+<blockquote>
+
+This project can be run from the command line using Gradle. Please skip to step 4.
+
+</blockquote>
+</p>
+</details>
+
+<details><summary><b>Step 3b: Import Gradle Project (IntelliJ Users Only)</b></summary>
 <p>
 <blockquote>
 
@@ -45,7 +55,7 @@ Clone the repository by running the following command:
 </p>
 </details>
 
-<details><summary><b>Step 3b: Import Gradle Project (Eclipse Users Only)</b></summary>
+<details><summary><b>Step 3c: Import Gradle Project (Eclipse Users Only)</b></summary>
 <p>
 <blockquote>
 
